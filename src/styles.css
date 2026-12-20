@@ -1,0 +1,32 @@
+@import url("https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #14110e;
+  --color-surface: #221c17;
+  --color-fg: #efe6d6;
+  --color-muted: #a39886;
+  --color-accent: #e07a3d;
+  --font-sans: "IBM Plex Sans KR", system-ui, sans-serif;
+  --font-display: "Black Han Sans", sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
