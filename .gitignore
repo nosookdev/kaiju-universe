@@ -1,8 +1,12 @@
+.vercel
+.node_modules.lock
+.project_id
 node_modules
 dist
 .output
 .env
 .env.*
+.grok
 screenshots
 attachments
 artifacts
